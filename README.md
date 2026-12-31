@@ -19,10 +19,10 @@ I am pursuing a Bachelor of Engineering (B.E.) in Electrical Engineering at Chan
 
 | Project | Overview |
 | --- | --- |
-| [Industrial Water Management and Automation System](https://github.com/beladibabeker/Portfolio/tree/main/Smart_Water_Management_System_Backup) | In development — simulation of water-level monitoring, flow monitoring, pump control and fault detection. |
-| [Smart IoT-Based Energy Monitoring System](https://github.com/beladibabeker/Portfolio/tree/main/Smart%20IoT-Based%20Energy) | ESP32-based monitoring and IoT dashboard for electrical measurements. |
-| [DC Motor Direction Control](https://github.com/beladibabeker/Portfolio/tree/main/Motor%20Rotation%20Direction%20Control) | Electrical motor direction control project. |
-| [Smart Light Intensity Monitoring](https://github.com/beladibabeker/Portfolio/tree/main/Dual%20LDR%20Light%20Intensity) | Embedded sensing and light-intensity monitoring using ESP32. |
+| [Industrial Water Management and Automation System](https://github.com/beladibabeker/industrial-water-automation) | In development — simulation of water-level monitoring, flow monitoring, pump control and fault detection. |
+| [Smart IoT-Based Energy Monitoring System](https://github.com/beladibabeker/iot-energy-monitoring) | ESP32-based monitoring and IoT dashboard for electrical measurements. |
+| [DC Motor Direction Control](https://github.com/beladibabeker/dc-motor-direction-control) | Electrical motor direction control project. |
+| [Smart Light Intensity Monitoring](https://github.com/beladibabeker/esp32-light-intensity-monitoring) | Embedded sensing and light-intensity monitoring using ESP32. |
 | [Personal Portfolio](https://github.com/beladibabeker/Portfolio) | Engineering projects, education, technical skills and certifications, presented through a responsive website. |
 
 ## Currently learning
